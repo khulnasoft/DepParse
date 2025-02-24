@@ -1,0 +1,2 @@
+requests  # Add any dependencies you need
+networkx  # For graph analysis
